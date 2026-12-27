@@ -35,4 +35,13 @@
 |  |
 | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/difflrn/Leetcode-2-DSA/tree/master/1441-build-an-array-with-stack-operations) |
+| [3894-traffic-signal-color](https://github.com/difflrn/Leetcode-2-DSA/tree/master/3894-traffic-signal-color) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/difflrn/Leetcode-2-DSA/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/difflrn/Leetcode-2-DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
