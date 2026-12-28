@@ -9,6 +9,7 @@
 | [0645-set-mismatch](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/difflrn/Leetcode-2-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1441-build-an-array-with-stack-operations](https://github.com/difflrn/Leetcode-2-DSA/tree/master/1441-build-an-array-with-stack-operations) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/difflrn/Leetcode-2-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,4 +47,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/difflrn/Leetcode-2-DSA/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/difflrn/Leetcode-2-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
