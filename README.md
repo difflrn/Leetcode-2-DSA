@@ -47,6 +47,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0125-valid-palindrome) |
 | [3894-traffic-signal-color](https://github.com/difflrn/Leetcode-2-DSA/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
@@ -55,6 +56,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
