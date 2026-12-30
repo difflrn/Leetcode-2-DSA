@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0011-container-with-most-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -57,6 +58,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0283-move-zeroes) |
@@ -64,4 +66,8 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/difflrn/Leetcode-2-DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
